@@ -1,0 +1,488 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Generated Schema",
+  "type": "object",
+  "properties": {
+    "CONSTANTS": {
+      "type": "object",
+      "properties": {
+        "BALL_ANIMATION_DURATION": {
+          "type": "integer",
+          "examples": [
+            8000
+          ]
+        },
+        "BALL_ANIMATION_OFFSET": {
+          "type": "integer",
+          "examples": [
+            45
+          ]
+        },
+        "BALL_ANIMATION_TOTAL_SPINS": {
+          "type": "integer",
+          "examples": [
+            6
+          ]
+        },
+        "BALL_GLOW_SIZE": {
+          "type": "integer",
+          "examples": [
+            4
+          ]
+        },
+        "BALL_IMAGE_SIZE": {
+          "type": "integer",
+          "examples": [
+            24
+          ]
+        },
+        "BALL_SHADOW_BLUR": {
+          "type": "integer",
+          "examples": [
+            8
+          ]
+        },
+        "BALL_TRACK_RADIUS_RATIO": {
+          "type": "number",
+          "examples": [
+            0.85
+          ]
+        },
+        "BET_PAYOUTS": {
+          "type": "object",
+          "properties": {
+            "column": {
+              "type": "integer",
+              "examples": [
+                2
+              ]
+            },
+            "corner": {
+              "type": "integer",
+              "examples": [
+                8
+              ]
+            },
+            "dozen": {
+              "type": "integer",
+              "examples": [
+                2
+              ]
+            },
+            "high_low": {
+              "type": "integer",
+              "examples": [
+                1
+              ]
+            },
+            "odd_even": {
+              "type": "integer",
+              "examples": [
+                1
+              ]
+            },
+            "red_black": {
+              "type": "integer",
+              "examples": [
+                1
+              ]
+            },
+            "six_line": {
+              "type": "integer",
+              "examples": [
+                5
+              ]
+            },
+            "split": {
+              "type": "integer",
+              "examples": [
+                17
+              ]
+            },
+            "straight": {
+              "type": "integer",
+              "examples": [
+                35
+              ]
+            },
+            "street": {
+              "type": "integer",
+              "examples": [
+                11
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "CASINO_LIGHTING_COLOR": {
+          "type": "string",
+          "examples": [
+            "#FFD700"
+          ],
+          "format": "color",
+          "description": "Color property (HEX format)"
+        },
+        "CHIP_VALUES": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "INITIAL_CHIP_BALANCE": {
+          "type": "integer",
+          "examples": [
+            10000
+          ]
+        },
+        "MOCK_ACCOUNT": {
+          "type": "string",
+          "examples": [
+            "0x1a2b3c4d5e6f7g8h9i0j1k2l3m4n5o6p7q8r9s0t"
+          ]
+        },
+        "NUMBER_COLORS": {
+          "type": "object",
+          "properties": {
+            "0": {
+              "type": "string",
+              "examples": [
+                "green"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "1": {
+              "type": "string",
+              "examples": [
+                "red"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "10": {
+              "type": "string",
+              "examples": [
+                "black"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "11": {
+              "type": "string",
+              "examples": [
+                "black"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "12": {
+              "type": "string",
+              "examples": [
+                "red"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "13": {
+              "type": "string",
+              "examples": [
+                "black"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "14": {
+              "type": "string",
+              "examples": [
+                "red"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "15": {
+              "type": "string",
+              "examples": [
+                "black"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "16": {
+              "type": "string",
+              "examples": [
+                "red"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "17": {
+              "type": "string",
+              "examples": [
+                "black"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "18": {
+              "type": "string",
+              "examples": [
+                "red"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "19": {
+              "type": "string",
+              "examples": [
+                "red"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "2": {
+              "type": "string",
+              "examples": [
+                "black"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "20": {
+              "type": "string",
+              "examples": [
+                "black"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "21": {
+              "type": "string",
+              "examples": [
+                "red"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "22": {
+              "type": "string",
+              "examples": [
+                "black"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "23": {
+              "type": "string",
+              "examples": [
+                "red"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "24": {
+              "type": "string",
+              "examples": [
+                "black"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "25": {
+              "type": "string",
+              "examples": [
+                "red"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "26": {
+              "type": "string",
+              "examples": [
+                "black"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "27": {
+              "type": "string",
+              "examples": [
+                "red"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "28": {
+              "type": "string",
+              "examples": [
+                "black"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "29": {
+              "type": "string",
+              "examples": [
+                "black"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "3": {
+              "type": "string",
+              "examples": [
+                "red"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "30": {
+              "type": "string",
+              "examples": [
+                "red"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "31": {
+              "type": "string",
+              "examples": [
+                "black"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "32": {
+              "type": "string",
+              "examples": [
+                "red"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "33": {
+              "type": "string",
+              "examples": [
+                "black"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "34": {
+              "type": "string",
+              "examples": [
+                "red"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "35": {
+              "type": "string",
+              "examples": [
+                "black"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "36": {
+              "type": "string",
+              "examples": [
+                "red"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "4": {
+              "type": "string",
+              "examples": [
+                "black"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "5": {
+              "type": "string",
+              "examples": [
+                "red"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "6": {
+              "type": "string",
+              "examples": [
+                "black"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "7": {
+              "type": "string",
+              "examples": [
+                "red"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "8": {
+              "type": "string",
+              "examples": [
+                "black"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            },
+            "9": {
+              "type": "string",
+              "examples": [
+                "red"
+              ],
+              "format": "color",
+              "description": "CSS named color"
+            }
+          },
+          "additionalProperties": true
+        },
+        "WHEEL_BORDER_COLOR": {
+          "type": "string",
+          "examples": [
+            "#8B4513"
+          ],
+          "format": "color",
+          "description": "Color property (HEX format)"
+        },
+        "WHEEL_ORDER": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "WHEEL_SHADOW_BLUR": {
+          "type": "integer",
+          "examples": [
+            30
+          ]
+        },
+        "WHEEL_SHADOW_SPREAD": {
+          "type": "integer",
+          "examples": [
+            5
+          ]
+        },
+        "WHEEL_SIZE_DESKTOP": {
+          "type": "integer",
+          "examples": [
+            500
+          ]
+        },
+        "WHEEL_SIZE_MOBILE": {
+          "type": "integer",
+          "examples": [
+            350
+          ]
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}
